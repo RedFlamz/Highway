@@ -141,5 +141,5 @@ const PROGRESS = [
   { name: "+X (East)", percent: 100, status: "Done Jan 2025" },
   { name: "-X (West)",  percent: 100,  status: "Done Nov 2026" },
   { name: "+Z (South)",   percent: 10,  status: "In progress" },
-  { name: "-Z (North)",    percent: 0,   status: "Canceled" }
+  { name: "-Z (North)",    percent: 0,   status: "Temporarily Canceled" }
 ];
