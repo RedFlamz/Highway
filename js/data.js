@@ -66,7 +66,7 @@ const NAV_SETTINGS = {
 // Easiest way to make these: open locations.html?edit, click "Draw path", click along the path,
 // then "Finish path" - the page shows the exact lines to paste here.
 const PATHS = [
-  { name: "LH10", status: "construction", points: [[3, 3397], [3, 25000]] },
+  { name: "LH10", status: "construction", points: [[3, 5224], [3, 25000]] },
     { name: "LH505", status: "construction", points: [[19650, -1350], [19650, -5949]] },
   { name: "LH5 Connector", status: "closed", points: [[11241, -341], [11087, -341]] },
   { name: "Old Cobble Rd", status: "path", points: [[1712, -4], [1712, -682]] }
@@ -121,7 +121,7 @@ const ROAD_NAMES = [
   { near: [-24308, -354],   name: "LH5",         major: true },   // last stretch to the -X end
   // south from spawn
   { near: [-1, 220],        name: "LH10",          major: true },
-  { near: [3, 3100],        name: "LH10",          major: true },
+  { near: [3, 5000],        name: "LH10",          major: true },
   // Brightnesss's roads
   { near: [-3402, -2658],   name: "LH20", major: true },  // main road to Shop/EXP
   { near: [-3402, -12598],  name: "LH20", major: true },
